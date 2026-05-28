@@ -1,0 +1,98 @@
+name: Bug Report
+description: Report a bug or unexpected behaviour in LighterMind.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this bug report! Please provide as much detail as possible so we can reproduce and fix the issue quickly.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is.
+      placeholder: "Example: The app crashes when I tap the 'New Entry' button."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Step-by-step instructions to reliably reproduce the issue.
+      placeholder: |
+        1. Open the app
+        2. Tap '...'
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What actually happened instead?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      description: Which platform(s) are you seeing the issue on?
+      multiple: true
+      options:
+        - iOS (iPhone)
+        - iPadOS (iPad)
+        - macOS
+    validations:
+      required: true
+
+  - type: input
+    id: os_version
+    attributes:
+      label: OS version
+      description: "e.g. iOS 17.4.1, macOS 14.5"
+      placeholder: "iOS 17.4.1"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device model
+      description: "e.g. iPhone 15 Pro, iPad Air (M2), MacBook Pro M3"
+      placeholder: "iPhone 15 Pro"
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: LighterMind app version
+      description: Find this in Settings → About inside the app.
+      placeholder: "1.2.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or screen recordings
+      description: If applicable, drag and drop images or videos here to help explain the problem.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Any other information that might be relevant (e.g. does it happen every time, only after a specific action, etc.).

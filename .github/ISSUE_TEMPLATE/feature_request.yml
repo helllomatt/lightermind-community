@@ -1,0 +1,51 @@
+name: Feature Request
+description: Suggest an idea or improvement for LighterMind.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea that would make LighterMind better? We'd love to hear it! Please fill in the details below.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the problem or limitation you're running into that prompted this idea.
+      placeholder: "Example: I often want to review my past week's entries at a glance, but there's no summary view."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Describe the feature you'd like
+      description: A clear and concise description of what you want to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've considered
+      description: Have you tried any workarounds or alternative approaches? If so, describe them.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform(s) this feature applies to
+      multiple: true
+      options:
+        - iOS (iPhone)
+        - iPadOS (iPad)
+        - macOS
+        - All platforms
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Add any other context, mockups, or screenshots about the feature request here.
